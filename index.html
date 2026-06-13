@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zuidstraat 84 & 84A, Den Helder — Herenhuis met splitsingsmogelijkheid en gemengde bestemming</title>
+<meta name="description" content="Karakteristiek herenhuis (140 m²) in het centrum van Den Helder. Architecttekening voor splitsing naar twee woningen (84 en 84A), gemengde bestemming voor wonen en werken, zuidwest-tuin van 50 m². Renovatieproject met veel potentie.">
+
+<!-- AI / search-intent meta -->
+<meta name="keywords" content="kluswoning Den Helder, herenhuis te koop Den Helder, splitsbaar huis Noord-Holland, pand wonen en werken Den Helder, renovatieproject Grachtengordel Den Helder, huis met tuin en achterom Den Helder, gemengde bestemming woonhuis Den Helder centrum">
+
+<style>
+  :root {
+    --ink: #2B2823;
+    --plaster: #F2EBE0;
+    --brick: #B5673A;
+    --shutter: #5C7A6B;
+    --stone: #8A8378;
+    --line: rgba(43,40,35,0.12);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--plaster);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .label {
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--shutter);
+    font-weight: 600;
+  }
+
+  a { color: var(--brick); text-decoration: none; border-bottom: 1px solid currentColor; }
+  a:hover { opacity: 0.7; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--brick); outline-offset: 3px; }
+
+  /* ---- Layout shell: the split motif ---- */
+  .page {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  header.hero {
+    padding: 64px 0 56px;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+
+  .hero .eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.2rem, 5.5vw, 4rem);
+    line-height: 1.08;
+    max-width: 18ch;
+  }
+
+  .hero .lede {
+    margin-top: 20px;
+    max-width: 48ch;
+    font-size: 1.15rem;
+    color: var(--ink);
+  }
+
+  .hero .price-row {
+    margin-top: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    align-items: baseline;
+  }
+
+  .hero .price {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--brick);
+  }
+
+  .hero .meta-stats {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  .meta-stat .num {
+    font-size: 1.25rem;
+    font-weight: 700;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+  .meta-stat .unit {
+    font-size: 0.85rem;
+    color: var(--stone);
+  }
+
+  /* ---- The split: two-column sections that diverge ---- */
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 0;
+    padding: 56px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .split .divider {
+    background: linear-gradient(to bottom, transparent, var(--line) 10%, var(--line) 90%, transparent);
+    position: relative;
+  }
+  .split .divider::before {
+    content: "84";
+    position: absolute;
+    top: -10px; left: 50%;
+    transform: translateX(-50%);
+    background: var(--plaster);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 0.75rem;
+    color: var(--stone);
+    padding: 2px 6px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .split.alt .divider::before { content: "84A"; }
+
+  .split .col { padding: 0 36px; }
+  .split .col:first-child { padding-left: 0; }
+  .split .col:last-child { padding-right: 0; }
+
+  .split h2 {
+    font-size: 1.5rem;
+    margin-bottom: 14px;
+  }
+
+  .split p { margin-bottom: 12px; color: var(--ink); }
+  .split p.muted { color: var(--stone); font-size: 0.95rem; }
+
+  /* facts list */
+  .facts {
+    list-style: none;
+    margin-top: 18px;
+    display: grid;
+    gap: 8px;
+  }
+  .facts li {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dotted var(--line);
+    padding: 6px 0;
+    font-size: 0.95rem;
+  }
+  .facts li span:last-child {
+    font-weight: 600;
+    font-family: 'Source Serif 4', Georgia, serif;
+  }
+
+  /* Mobile: collapse split */
+  @media (max-width: 760px) {
+    .split { grid-template-columns: 1fr; gap: 32px; }
+    .split .divider { display: none; }
+    .split .col { padding: 0; }
+  }
+
+  /* ---- Closing / CTA ---- */
+  .cta {
+    padding: 64px 0 80px;
+    text-align: center;
+  }
+  .cta h2 {
+    font-size: 1.8rem;
+    margin-bottom: 14px;
+  }
+  .cta p {
+    max-width: 42ch;
+    margin: 0 auto 28px;
+    color: var(--stone);
+  }
+  .cta-button {
+    display: inline-block;
+    background: var(--brick);
+    color: var(--plaster);
+    border: none;
+    padding: 16px 36px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 2px;
+    text-decoration: none;
+    border-bottom: none;
+    transition: opacity 0.15s ease;
+  }
+  .cta-button:hover { opacity: 0.85; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0 40px;
+    font-size: 0.85rem;
+    color: var(--stone);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  /* Language toggle */
+  .lang-toggle {
+    position: absolute;
+    top: 64px;
+    right: 24px;
+    display: flex;
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+  .lang-toggle button {
+    background: none;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    padding: 4px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .lang-toggle button.active {
+    background: var(--ink);
+    color: var(--plaster);
+    border-color: var(--ink);
+  }
+  @media (max-width: 600px) {
+    .lang-toggle { position: static; margin-top: 24px; }
+  }
+
+  [data-lang="en"] { display: none; }
+  body.show-en [data-lang="nl"] { display: none; }
+  body.show-en [data-lang="en"] { display: revert; }
+  body.show-en .facts li[data-lang="en"] { display: flex; }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <header class="hero">
+    <div class="lang-toggle">
+      <button class="active" id="btn-nl" onclick="setLang('nl')">NL</button>
+      <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+
+    <p class="label eyebrow" data-lang="nl">Grachtengordel · Den Helder centrum</p>
+    <p class="label eyebrow" data-lang="en">Grachtengordel · Den Helder city centre</p>
+
+    <h1 data-lang="nl">Eén pand, twee adressen, en een architecttekening die het verschil al heeft uitgewerkt.</h1>
+    <h1 data-lang="en">One building, two addresses, and an architect's drawing that already worked out the split.</h1>
+
+    <p class="lede" data-lang="nl">
+      Zuidstraat 84 en 84A: een ruim herenhuis (circa 140 m² woonoppervlak) met gemengde bestemming, een zuidwest-tuin met achterom, en een door K.J.K. Architecten uitgewerkt plan om het pand te splitsen naar twee zelfstandige eenheden. Op loopafstand van Willemsoord, het centrum en de Noordzeedijk.
+    </p>
+    <p class="lede" data-lang="en">
+      Zuidstraat 84 and 84A: a spacious townhouse (approx. 140 m² of living space) with mixed-use zoning, a southwest-facing garden with rear access, and an architect's plan (by K.J.K. Architecten) for splitting the building into two independent units. Walking distance to Willemsoord, the city centre and the Noordzeedijk.
+    </p>
+
+    <div class="price-row">
+      <div class="price">€ 249.500 <span style="font-size:1rem; font-weight:400; color:var(--stone);" data-lang="nl">k.k.</span><span style="font-size:1rem; font-weight:400; color:var(--stone);" data-lang="en">buyer's costs</span></div>
+      <div class="meta-stats">
+        <div class="meta-stat"><span class="num">140</span> <span class="unit">m² wonen</span></div>
+        <div class="meta-stat"><span class="num">105</span> <span class="unit">m² perceel</span></div>
+        <div class="meta-stat"><span class="num">50</span> <span class="unit">m² tuin (zw)</span></div>
+        <div class="meta-stat"><span class="num">3</span> <span class="unit">woonlagen</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: the split potential -->
+  <section class="split">
+    <div class="col">
+      <p class="label" data-lang="nl">Mogelijkheid</p>
+      <p class="label" data-lang="en">Possibility</p>
+      <h2 data-lang="nl">Splitsen naar twee woningen</h2>
+      <h2 data-lang="en">Split into two homes</h2>
+      <p data-lang="nl">Het pand heeft al twee huisnummers — 84 en 84A — en er ligt een architecttekening van K.J.K. Architecten die de splitsing concreet uitwerkt. Voor wie wil verhuren, een gezin wil huisvesten naast een eigen praktijk, of simpelweg de investering wil spreiden: het voorbereidende denkwerk is al gedaan.</p>
+      <p data-lang="en">The building already carries two house numbers — 84 and 84A — and an architect's drawing from K.J.K. Architecten works out the split in detail. For buyers looking to rent out a unit, house a family alongside a home office, or simply spread the investment: the groundwork is already done.</p>
+    </div>
+    <div class="divider"></div>
+    <div class="col">
+      <p class="label" data-lang="nl">Mogelijkheid</p>
+      <p class="label" data-lang="en">Possibility</p>
+      <h2 data-lang="nl">Wonen én werken</h2>
+      <h2 data-lang="en">Live and work</h2>
+      <p data-lang="nl">Een gemengde bestemming betekent dat een praktijk, atelier of kantoor aan huis is toegestaan naast de woonfunctie. Voor zelfstandigen, consultants of dienstverleners die hun werkplek en woning willen combineren, zonder twee adressen te onderhouden.</p>
+      <p data-lang="en">Mixed-use zoning means a practice, studio or home office is permitted alongside residential use. For freelancers, consultants or service providers who want to combine their workplace and home, without maintaining two addresses.</p>
+    </div>
+  </section>
+
+  <!-- Section 2: renovation + garden -->
+  <section class="split alt">
+    <div class="col">
+      <p class="label" data-lang="nl">Project</p>
+      <p class="label" data-lang="en">Project</p>
+      <h2 data-lang="nl">Renovatie naar eigen smaak</h2>
+      <h2 data-lang="en">Renovate to your own taste</h2>
+      <p data-lang="nl">Een kluswoning uit 1966 met een indeling die ruimte biedt: op de begane grond een extra ruimte naast de woonkamer, op de eerste verdieping mogelijkheden voor meerdere slaapkamers waar nu een woonkamer, keuken en badkamer zijn. De drie slaapkamers op de tweede verdieping en de bergzolder geven verdere uitbreidingsruimte.</p>
+      <p data-lang="en">A 1966 renovation project with a layout that leaves room to work with: an extra room beside the living room on the ground floor, and on the first floor, potential for multiple bedrooms where a living room, kitchen and bathroom currently sit. The three bedrooms on the second floor and the attic storage offer further expansion potential.</p>
+    </div>
+    <div class="divider"></div>
+    <div class="col">
+      <p class="label" data-lang="nl">Buiten</p>
+      <p class="label" data-lang="en">Outdoors</p>
+      <h2 data-lang="nl">Tuin op het zuidwesten, met achterom</h2>
+      <h2 data-lang="en">Southwest-facing garden, with rear access</h2>
+      <p data-lang="nl">Een achtertuin van circa 50 m² (8 meter diep, 6,2 meter breed), gelegen op het zuidwesten en bereikbaar via een achterom — zon tot in de avond, en de mogelijkheid om fietsen, materialen of een aanhanger zonder gedoe naar achteren te brengen.</p>
+      <p data-lang="en">A back garden of approximately 50 m² (8 metres deep, 6.2 metres wide), facing southwest and accessible via a rear gate — sun well into the evening, and the option to bring bikes, materials or a trailer round the back without hassle.</p>
+    </div>
+  </section>
+
+  <!-- Section 3: location + numbers -->
+  <section class="split">
+    <div class="col">
+      <p class="label" data-lang="nl">Locatie</p>
+      <p class="label" data-lang="en">Location</p>
+      <h2 data-lang="nl">Midden in het zuidelijk stadshart</h2>
+      <h2 data-lang="en">In the southern heart of the city</h2>
+      <p data-lang="nl">De Zuidstraat ligt op loopafstand van de winkels, horeca en cultuur van Willemsoord, de Noordzeedijk, scholen en de prijswinnende bibliotheek School 7. Openbaar vervoer, huisartsen en supermarkten zijn allemaal nabij.</p>
+      <p data-lang="en">Zuidstraat is within walking distance of the shops, restaurants and cultural venues of Willemsoord, the Noordzeedijk, schools and the award-winning School 7 library. Public transport, GPs and supermarkets are all nearby.</p>
+    </div>
+    <div class="divider"></div>
+    <div class="col">
+      <p class="label" data-lang="nl">Cijfers</p>
+      <p class="label" data-lang="en">The numbers</p>
+      <h2 data-lang="nl">Op een rij</h2>
+      <h2 data-lang="en">At a glance</h2>
+      <ul class="facts">
+        <li data-lang="nl"><span>Vraagprijs</span><span>€ 249.500 k.k.</span></li>
+        <li data-lang="en"><span>Asking price</span><span>€ 249,500 buyer's costs</span></li>
+        <li data-lang="nl"><span>Prijs per m²</span><span>€ 1.782</span></li>
+        <li data-lang="en"><span>Price per m²</span><span>€ 1,782</span></li>
+        <li data-lang="nl"><span>Bouwjaar</span><span>1966</span></li>
+        <li data-lang="en"><span>Year built</span><span>1966</span></li>
+        <li data-lang="nl"><span>Energielabel</span><span>E</span></li>
+        <li data-lang="en"><span>Energy label</span><span>E</span></li>
+        <li data-lang="nl"><span>Inhoud</span><span>482 m³</span></li>
+        <li data-lang="en"><span>Volume</span><span>482 m³</span></li>
+        <li data-lang="nl"><span>Aanvaarding</span><span>In overleg</span></li>
+        <li data-lang="en"><span>Possession</span><span>By arrangement</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2 data-lang="nl">Bezichtigen of meer informatie</h2>
+    <h2 data-lang="en">Viewings and full details</h2>
+    <p data-lang="nl">De volledige officiële listing, inclusief alle foto's, kadastrale gegevens en de mogelijkheid om een bezichtiging in te plannen, staat op Funda.</p>
+    <p data-lang="en">The complete official listing — including all photos, land registry details and viewing requests — is on Funda.</p>
+    <a class="cta-button" href="https://www.funda.nl/detail/koop/den-helder/huis-zuidstraat-84/89788276/" target="_blank" rel="noopener">
+      <span data-lang="nl">Bekijk de listing op Funda</span>
+      <span data-lang="en">View the listing on Funda</span>
+    </a>
+  </section>
+
+  <footer>
+    <span data-lang="nl">Zuidstraat 84 &amp; 84A, 1781 BV Den Helder</span>
+    <span data-lang="en">Zuidstraat 84 &amp; 84A, 1781 BV Den Helder</span>
+    <span data-lang="nl">Aangeboden door Funda-makelaar — zie volledige listing voor contactgegevens</span>
+    <span data-lang="en">Listed by Funda agent — see full listing for contact details</span>
+  </footer>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.body.classList.toggle('show-en', lang === 'en');
+    document.getElementById('btn-nl').classList.toggle('active', lang === 'nl');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = lang;
+  }
+</script>
+
+</body>
+</html>
